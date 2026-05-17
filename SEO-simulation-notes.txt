@@ -1,0 +1,15 @@
+SEO Simulation Notes
+
+After uploading this project to GitHub Pages, copy the live website URL and use a free SEO checker such as Seobility.
+
+Suggested interpretation:
+The website includes a clear page title, meta description, meta keywords, author tag, semantic HTML sections, social media links, and a simple blog page. These elements help improve search engine visibility and make the website easier for users and search engines to understand.
+
+Screenshots to take:
+1. SEOPromotion folder showing index.html, style.css, promotion-plan.txt, blog.html, and images folder.
+2. index.html code showing meta tags.
+3. Website home page open in browser.
+4. Social media icons visible on the page.
+5. GitHub repository page after uploading files.
+6. GitHub Pages settings showing the site is live.
+7. SEO tool results page.
